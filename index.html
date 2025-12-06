@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="Favicon.png"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header / Navigation -->
+  <header class="header" id="top">
+    <nav class="nav glass">
+      <a href="#home" class="nav__logo">
+        <div class="nav__logo-mark">
+          <!-- Replace with your own logo image in the assets folder -->
+          <img src="https://scontent.fbag1-2.fna.fbcdn.net/v/t1.15752-9/476082225_580628891641186_8063954257276988741_n.jpg?stp=dst-jpg_s2048x2048_tt6&_nc_cat=104&ccb=1-7&_nc_sid=0024fc&_nc_ohc=RVTi8266nnMQ7kNvwEMVIXz&_nc_oc=AdnCR5qu1CwnVooApqeAehtcOrbbFS62jJSBJvT1N4aOuJr53Vd0H6qBmQsN6ZL_L_w&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fbag1-2.fna&oh=03_Q7cD4AFENEurGjOIxwkAobuh1VRTFBT4RUPONzT57-blAjUW4A&oe=695A1C59" alt="Jasper Finuliar logo">
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">Jasper Finuliar</span>
+          <span class="nav__logo-role">Editor</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav__burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#designs">Designs</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__content glass">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Edits That Capture Emotion</p>
+          <h1 class="hero__title">
+            Hi, I’m <span class="accent"><i>Jasper Finuliar</i></span>,<br>
+            a Video Editor based in <span class="accent">Philippines</span>.
+          </h1>
+          <p class="hero__subtitle">Editor / Cinematic Storyteller</p>
+
+          <p class="hero__description">
+            I’m a video editor who transforms ideas into smooth, engaging visuals. I focus on clean cuts, strong storytelling, and dynamic pacing to bring every project to life.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View My Work</a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__avatar glass">
+            <div class="hero__avatar-image">
+              <!-- Replace src with your own image inside assets folder -->
+              <img src="https://scontent.fbag1-2.fna.fbcdn.net/v/t1.15752-9/476082225_580628891641186_8063954257276988741_n.jpg?stp=dst-jpg_s2048x2048_tt6&_nc_cat=104&ccb=1-7&_nc_sid=0024fc&_nc_ohc=RVTi8266nnMQ7kNvwEMVIXz&_nc_oc=AdnCR5qu1CwnVooApqeAehtcOrbbFS62jJSBJvT1N4aOuJr53Vd0H6qBmQsN6ZL_L_w&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fbag1-2.fna&oh=03_Q7cD4AFENEurGjOIxwkAobuh1VRTFBT4RUPONzT57-blAjUW4A&oe=695A1C59" alt="Video Editor portrait placeholder" size="200px">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Works Title -->
+    <section class="works-title-section scroll-animate">
+      <h2 class="works-title">My Works</h2>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section scroll-animate" id="projects">
+      <div class="section__header scroll-animate">
+        <h2 class="section__title">Video Edits</h2>
+        <p class="section__subtitle">
+          A selection of edits, trailers, and cinematic cuts that showcase my approach to pacing, color, and story.
+        </p>
+      </div>
+
+      <div class="projects__grid">
+        <!-- Project Card 1 -->
+        <article class="project-card glass scroll-animate">
+          <a href="A day in my life vlog.mp4" class="project-card__link" target="_blank">
+            <div class="project-card__thumb">
+              <video class="project-card__video" src="A day in my life vlog.mp4" muted loop autoplay playsinline></video>
+              <div class="project-card__overlay">
+                <span class="project-card__tag">Cinematic Reel</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">A day in my life blog</h3>
+              <p class="project-card__text">
+                A cinematic editing style that blends smooth transitions, dramatic pacing, and color-graded visuals to elevate everyday moments into emotional storytelling.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card glass">
+          <a href="Advocacy.mp4" class="project-card__link" target="_blank">
+            <div class="project-card__thumb project-card__thumb--two">
+              <video class="project-card__video" src="Advocacy.mp4" muted loop autoplay playsinline></video>
+              <div class="project-card__overlay">
+                <span class="project-card__tag">Advocate Video</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Advocacy for Cats</h3>
+              <p class="project-card__text">
+                Dynamic transitions, strong typography, and impactful imagery work together to deliver a message that pushes audiences to listen, feel, and take action.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card glass">
+          <a href="Cornymo.mp4" class="project-card__link" target="_blank">
+            <div class="project-card__thumb project-card__thumb--three">
+              <video class="project-card__video" src="Cornymo.mp4" muted loop autoplay playsinline></video>
+              <div class="project-card__overlay">
+                <span class="project-card__tag">Commercial</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Brand Launch Teaser</h3>
+              <p class="project-card__text">
+                Fast-paced promo edit with sound design and transitions tailored for product launch campaigns.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Project Card 4 -->
+        <article class="project-card glass">
+          <a href="Exhibit.mp4" class="project-card__link" target="_blank">
+            <div class="project-card__thumb project-card__thumb--four">
+              <video class="project-card__video" src="Exhibit.mp4" muted loop autoplay playsinline></video>
+              <div class="project-card__overlay">
+                <span class="project-card__tag">Event Coverage</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">School Program</h3>
+              <p class="project-card__text">
+                A lively editing style that combines smooth transitions, upbeat pacing, and vibrant visuals to capture the energy and excitement of school programs.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Project Card 5 -->
+        <article class="project-card glass">
+          <a href="Balance Checked APT Parody - San Jacinto National High School.mp4" class="project-card__link" target="_blank">
+            <div class="project-card__thumb">
+              <video class="project-card__video" src="Balance Checked APT Parody - San Jacinto National High School.mp4" muted loop autoplay playsinline></video>
+              <div class="project-card__overlay">
+                <span class="project-card__tag">Music Video</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Music Video Edit</h3>
+              <p class="project-card__text">
+                Rhythm-driven editing with precise cuts, dynamic pacing, visual effects, and visual storytelling that syncs perfectly with the music.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Project Card 6 -->
+        <article class="project-card glass">
+          <a href="Tropeo (polished).mp4" class="project-card__link" target="_blank">
+            <div class="project-card__thumb project-card__thumb--two">
+              <video class="project-card__video" src="Tropeo (polished).mp4" muted loop autoplay playsinline></video>
+              <div class="project-card__overlay">
+                <span class="project-card__tag">Short Film</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Tropeo</h3>
+              <p class="project-card__text">
+                A gripping editing style that builds tension through sharp cuts, rhythmic pacing, and dramatic sound design — keeping viewers on the edge of their seats.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Project Card 7 -->
+        
+      </div>
+    </section>
+
+    <!-- Designs Section -->
+    <section class="section scroll-animate" id="designs">
+      <div class="section__header scroll-animate">
+        <h2 class="section__title">Photo Edits</h2>
+        <p class="section__subtitle">
+          A collection of graphic design work including publicity materials, tarpaulin layouts, and promotional visuals.
+        </p>
+      </div>
+
+      <div class="designs__grid">
+        <!-- Design Card 1 -->
+        <article class="design-card glass scroll-animate">
+          <a href="SDO PANGASINAN II COUNTDOWN.jpg" class="design-card__link" target="_blank">
+            <div class="design-card__thumb">
+              <img class="design-card__image" src="SDO PANGASINAN II COUNTDOWN.jpg" alt="Pubmat design 1">
+              <div class="design-card__overlay">
+                <span class="design-card__tag">Pubmat</span>
+              </div>
+            </div>
+            <div class="design-card__body">
+              <h3 class="design-card__title">Event Countdown</h3>
+              <p class="design-card__text">
+                Eye-catching promotional material with bold typography and vibrant visuals.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Design Card 2 -->
+        <article class="design-card glass">
+          <a href="f2b87bec-7eb5-4c8a-aa4b-86039308288f.jpg" class="design-card__link" target="_blank">
+            <div class="design-card__thumb design-card__thumb--two">
+              <img class="design-card__image" src="f2b87bec-7eb5-4c8a-aa4b-86039308288f.jpg" alt="Tarpaulin design 1">
+              <div class="design-card__overlay">
+                <span class="design-card__tag">Tarpaulin</span>
+              </div>
+            </div>
+            <div class="design-card__body">
+              <h3 class="design-card__title">Event Tarpaulin</h3>
+              <p class="design-card__text">
+                Large-format design optimized for visibility and impact.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Design Card 3 -->
+        <article class="design-card glass">
+          <a href="553195288_804519432114507_379949557091524269_n.png" class="design-card__link" target="_blank">
+            <div class="design-card__thumb design-card__thumb--three">
+              <img class="design-card__image" src="553195288_804519432114507_379949557091524269_n.png" alt="Pubmat design 2">
+              <div class="design-card__overlay">
+                <span class="design-card__tag">Pubmat</span>
+              </div>
+            </div>
+            <div class="design-card__body">
+              <h3 class="design-card__title">Social Media Post</h3>
+              <p class="design-card__text">
+                Clean, modern design tailored for digital platforms.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <!-- Design Card 4 -->
+        <article class="design-card glass">
+          <a href="5. SAN JACINTO NHS.jpg" class="design-card__link" target="_blank">
+            <div class="design-card__thumb design-card__thumb--four">
+              <img class="design-card__image" src="5. SAN JACINTO NHS.jpg" alt="Tarpaulin design 2">
+              <div class="design-card__overlay">
+                <span class="design-card__tag">Tarpaulin</span>
+              </div>
+            </div>
+            <div class="design-card__body">
+              <h3 class="design-card__title">Event Tarpaulin</h3>
+              <p class="design-card__text">
+                Professional layout with clear messaging and visual hierarchy.
+              </p>
+            </div>
+          </a>
+        </article>
+
+        <article class="design-card glass scroll-animate">
+          <a href="FREE FALL_page-0001.jpg" class="design-card__link" target="_blank">
+            <div class="design-card__thumb design-card__thumb--four">
+              <img class="design-card__image" src="FREE FALL_page-0001.jpg" alt="Tarpaulin design 2">
+              <div class="design-card__overlay">
+                <span class="design-card__tag">Infographic</span>
+              </div>
+            </div>
+            <div class="design-card__body">
+              <h3 class="design-card__title">School Infographic</h3>
+              <p class="design-card__text">
+                A clean and organized design style that transforms complex data into visually engaging and easy-to-understand graphics.
+              </p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section scroll-animate" id="experience">
+      <div class="section__header scroll-animate">
+        <h2 class="section__title">Experience</h2>
+        <p class="section__subtitle">
+          My portfolio is a journey through my creative work — from first freelance projects to cinematic edits, each piece reflecting my growth and vision.
+        </p>
+      </div>
+
+      <div class="experience">
+        <div class="experience__timeline">
+          <div class="experience__item scroll-animate">
+            <div class="experience__marker"></div>
+            <div class="experience__content glass">
+              <div class="experience__meta">
+                <span class="experience__role">Video and Picture Editor</span>
+                <span class="experience__year">2017 – 2025</span>
+              </div>
+              <p class="experience__company">Freelance</p>
+              <p class="experience__desc">
+                Experienced in crafting cinematic videos, compelling photo edits, and visually appealing designs, with a focus on storytelling and delivering high-quality results.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="experience__skills glass scroll-animate">
+          <h3 class="experience__skills-title">Tools & Skills</h3>
+          <ul class="experience__skills-list">
+            <li>
+              <div class="experience__skill-icon experience__skill-icon--capcut">
+                <!-- Replace with your Capcut logo: assets/capcut-logo.png -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCYiK0DrqtO0w5wlM4EhQxUQBftQBmXJ_jfw&s" alt="Capcut Pro logo" class="experience__skill-logo">
+              </div>
+              Capcut Pro (Video Editing)
+            </li>
+            <li>
+              <div class="experience__skill-icon experience__skill-icon--davinci">
+                <!-- Replace with your DaVinci Resolve logo: assets/davinci-logo.png -->
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/DaVinci_Resolve_Studio.png" alt="DaVinci Resolve logo" class="experience__skill-logo">
+              </div>
+              Davinci Resolve (Video Editing)
+            </li>
+            <li>
+              <div class="experience__skill-icon experience__skill-icon--canva">
+                <!-- Replace with your Canva logo: assets/canva-logo.png -->
+                <img src="https://static.vecteezy.com/system/resources/previews/056/850/847/non_2x/canva-app-logo-on-a-transparent-background-free-png.png" alt="Canva logo" class="experience__skill-logo">
+              </div>
+              Canva (Design)
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section scroll-animate" id="contact">
+      <div class="section__header scroll-animate">
+        <h2 class="section__title">Let's Work Together!</h2>
+        <p class="section__subtitle">
+          Have a project, collaboration, or idea in mind? Share a few details and I’ll get back to you as soon as possible.
+        </p>
+      </div>
+
+      
+
+        <div class="contact__info glass scroll-animate">
+          <h3>Connect</h3>
+          <p class="contact__text">
+            Prefer socials? Reach out and let’s create something memorable.
+          </p>
+
+          <div class="contact__socials">
+            <!-- Replace # with your actual Instagram profile URL -->
+            <a href="https://www.instagram.com/jasperrrrzzz/" target="_blank" rel="noopener noreferrer" class="social-icon social-icon--ig" aria-label="Instagram">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png" alt="Instagram" class="social-icon__logo">
+            </a>
+            <!-- Replace # with your actual Facebook profile URL -->
+            <a href="https://www.facebook.com/jasper.finuliar.543815" target="_blank" rel="noopener noreferrer" class="social-icon social-icon--fb" aria-label="Facebook">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/2048px-2021_Facebook_icon.svg.png" alt="Facebook" class="social-icon__logo">
+            </a>
+            <!-- Replace # with your actual Gmail or LinkedIn profile URL -->
+            <a href="https://mail.google.com/mail/u/0/" target="_blank" rel="noopener noreferrer" class="social-icon social-icon--ln social-icon--with-text" aria-label="Gmail">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/1200px-Gmail_icon_%282020%29.svg.png" alt="Gmail" class="social-icon__logo">
+              <span class="social-icon__text">jasperjanangelof@gmail.com</span>
+            </a>
+          </div>
+
+          <p class="contact__note">
+            Available for freelance and remote collaborations.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner glass">
+      <p>© Jasperjan Finuliar Video Editor</p>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll-triggered animations using Intersection Observer
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    // Observe all elements with scroll-animate class
+    document.addEventListener('DOMContentLoaded', () => {
+      const animateElements = document.querySelectorAll('.scroll-animate');
+      animateElements.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+
+</html>
+
+
